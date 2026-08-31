@@ -2,4 +2,12 @@
 first = float(input("Enter the first number: "))
 second = float(input("Enter the second number: "))
 
-print(first + second)
+if first > second:
+    print("The first number is greater.")
+elif second > first:
+    print("The second number is greater.")
+else:
+    print("Both numbers are equal.")
+
+
+
